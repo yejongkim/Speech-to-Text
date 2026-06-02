@@ -30,7 +30,7 @@ class VoiceRecorder:
             records_dir: 녹음 파일을 저장할 디렉토리명
         """
         self.records_dir = records_dir
-        self.chunk = 1024
+        self.chunk = 1024 # 한번에 처리하는 데이터 덩어리 
         self.sample_format = pyaudio.paInt16 if pyaudio else None
         self.channels = 1
         self.rate = 44100
